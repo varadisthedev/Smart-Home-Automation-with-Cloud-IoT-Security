@@ -1,17 +1,19 @@
 # Smart Home Automation with Cloud + IoT Security
 
-A Smart Home IoT network has smart lights, cameras, and appliances connected to a cloud server.
--Homeowner controls devices via a website. through a secure mobile app (Application Layer)
--Firewall blocks unknown devices from connecting to IoT appliances.
--IoT traffic is properly encrypted (Presentation Layer).
--Persistent sessions (Session Layer) allow remote control of appliances.
--If a hacker PC tries to access IoT devices, firewall should deny
+- A Smart Home IoT network has smart lights, cameras, and appliances connected to a cloud server.
+- Homeowner controls devices via a website. through a secure mobile app (Application Layer)
+- Firewall blocks unknown devices from connecting to IoT appliances.
+- IoT traffic is properly encrypted (Presentation Layer).
+- Persistent sessions (Session Layer) allow remote control of appliances.
+- If a hacker PC tries to access IoT devices, firewall should deny
 
 # OSI Layers Focus:
 
--Application: IoT web app
--Presentation: SSL/TLS data encryption.
--Session: Persistent login sessions for homeowners.
+- Application: IoT web app
+- Presentation: SSL/TLS data encryption.
+- Session: Persistent login sessions for homeowners.
+
+![Logo](https://raw.githubusercontent.com/varadisthedev/Smart-Home-Automation-with-Cloud-IoT-Security/main/images/diag.png)
 
 # How to login to the portal? and how to make it work?
 
